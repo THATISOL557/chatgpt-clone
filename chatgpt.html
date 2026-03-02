@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ChatGPT</title>
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body>
+<div class="flex"> 
+    <!-- Sidebar -->  
+        <div class="hidden sm:block bg-neutral-100 h-screen w-70 px-4 py-5 relative">
+            <div class="flex gap-2 items-center">
+                <img src="./ChatGPT-0.svg" alt="" class="h-5">
+                <p class="font-semibold tracking-tight">ShivaGPT</p>
+            </div>
+            <div>
+                <p class="text-xs text-neutral-500 mt-5 font-semibold">Today</p>
+            </div>
+            <div class="text-neutral-700 px-3 py-2 text-sm hover:bg-neutral-200 hover:cursor-pointer rounded-lg my-2"><p>How to use Tailwind css</p></div>
+            <div class="text-neutral-700 px-3 py-2 text-sm hover:bg-neutral-200 hover:cursor-pointer rounded-lg my-2"><p>Write article on React.js</p></div>
+            <div class="text-neutral-700 px-3 py-2 text-sm hover:bg-neutral-200 hover:cursor-pointer rounded-lg my-2"><p>Give example of Truthy and Falsy</p></div>
+            <div class="text-neutral-700 px-3 py-2 text-sm hover:bg-neutral-200 hover:cursor-pointer rounded-lg my-2"><p>Fix errors in Js</p></div>
+            <div class="text-neutral-700 px-3 py-2 text-sm hover:bg-neutral-200 hover:cursor-pointer rounded-lg my-2"><p>What is the price in Nifty50</p></div>
+            <div class="text-neutral-700 px-3 py-2 text-sm hover:bg-neutral-200 hover:cursor-pointer rounded-lg my-2"><p>How to use Bootstrap css</p></div>
+            
+            <!-- Sidebar bottom -->
+             <div class="absolute bottom-3 w-[calc(100%-32px)]">
+                <div class="flex gap-3 items-center text-neutral-700 px-3 py-2 text-sm hover:bg-neutral-200 hover:cursor-pointer rounded-lg my-3">
+                    <div class="h-9 w-9 p-2 border border-neutral-300 rounded-full">
+                        <img src="./ChatGPT-5.svg" class="h-7 rounded-full" alt="">
+                    </div>
+                    <div>
+                        <p class="text-sm">Add Team Workspace</p>   
+                        <p class="text-xs text-neutral-400">Collaborate on team plan</p>
+                    </div>
+                </div>
+                <div class="flex gap-4 items-center text-neutral-700 px-3 py-2 text-sm hover:bg-neutral-200 hover:cursor-pointer rounded-lg my-3">
+                    <div class="h-9 w-9 p-2 border border-neutral-300 rounded-full">
+                        <img src="https://images.unsplash.com/photo-1568602471122-7832951cc4c5?q=80&w=1740&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" class="h-6 object-cover rounded-full" alt="">
+                    </div>   
+                    <div>
+                        <p>Shivakumar Thati</p>
+                    </div>
+                           
+                </div>
+            </div>
+        </div>
+        
+
+    <!-- Main Content -->
+    <div class="h-screen w-[90%] mx-auto sm:mx-0 sm:w-[calc(100%-280px)] relative">
+        <div class="sm:w-[90%] mx-auto w-full absolute bottom-5 left-1/2 -translate-x-1/2">
+            <div class="text-center mt-4">
+                <img src="./ChatGPT-0.svg" class="h-14 border inline border-neutral-200 rounded-full p-3" alt="">
+                <h1 class="font-semibold mt-3">How can I help you today !</h1>
+            </div>
+            <div class="md:flex flex flex-col sm:flex-row sm:block gap-3 mt-14">
+                <div class="border border-neutral-300 rounded-xl px-5 py-3 md:w-1/2 sm:w-full sm:mb-2 md:mb-0 hover:bg-neutral-50 hover:cursor-pointer">
+                    <h2 class="font-semibold">Create a morning routine !</h2>
+                    <p class="text-sm text-neutral-500">to boost my productivity</p>
+                </div>
+
+                <div class="border border-neutral-300  rounded-xl px-5 py-3 md:w-1/2 sm:w-full hover:bg-neutral-50 hover:cursor-pointer">
+                    <h2 class="font-semibold">Make up a Story!</h2>
+                    <p class="text-sm text-neutral-500">About toothbrushing sharky, super hero</p>
+                </div>
+            </div>
+
+            <div class="hidden sm:block md:flex flex gap-3 mt-8">
+                <div class="border border-neutral-300  rounded-xl px-5 py-3 w-1/2 sm:w-full sm:mb-2 md:mb-0 hover:bg-neutral-50 hover:cursor-pointer">
+                    <h2 class="font-semibold">Create a morning routine !</h2>
+                    <p class="text-sm text-neutral-500">to boost my productivity</p>
+                </div>
+
+                <div class="border border-neutral-300  rounded-xl px-5 py-3 w-1/2 sm:w-full hover:bg-neutral-50 hover:cursor-pointer">
+                    <h2 class="font-semibold">Make up a Story!</h2>
+                    <p class="text-sm text-neutral-500">About toothbrushing sharky, super hero</p>
+                </div>
+            </div>
+            <div>
+                <input type="text" placeholder="Message chatGPT" class="w-full px-5 py-3 border border-neutral-300  rounded-xl mt-3 focus:outline-none focus:shadow-sm">
+                <p class="text-sm text-neutral-400 mt-2 text-center">ChatGPT can make mistakes. Check important info !</p>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
